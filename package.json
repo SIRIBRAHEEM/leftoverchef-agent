@@ -1,0 +1,1 @@
+{"name":"leftoverchef-agent","version":"1.0.0","description":"LeftoverChef: a personal agent on Fly Sprites that turns kitchen leftovers into meal plans and backs them up via the GitHub connector.","main":"server.js","scripts":{"start":"node server.js"}}
